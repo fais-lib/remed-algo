@@ -1,5 +1,4 @@
-### Nama : Mohandes Faiz Ezzati H.
-### NIM : 1251170081
+### Nama : Mohandes Faiz Ezzati H. <br > NIM : 1251170081
 ### Absen : 11
 
 ### Materi 
