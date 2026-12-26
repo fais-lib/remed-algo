@@ -1,0 +1,51 @@
+/* =========================================
+CONTOH 1: Font Family & Fallback
+Simpan SS sebagai: css-font-1.png
+========================================= */
+.teks-serif {
+font-family: "Times New Roman", Times, serif;
+}
+.teks-sans {
+font-family: Arial, Helvetica, sans-serif;
+}
+/* =========================================
+CONTOH 2: Font Style & Font Weight
+Simpan SS sebagai: css-font-2.png
+========================================= */
+.judul-tebal {
+font-weight: bold;
+font-style: normal;
+}
+.kutipan-miring {
+font-style: italic;
+font-weight: 400;
+}
+/* =========================================
+CONTOH 3: Font Size (Satuan px & rem)
+Simpan SS sebagai: css-font-3.png
+========================================= */
+html {
+font-size: 16px;
+}
+.sub-judul {
+font-size: 1.5rem; /* Setara 24px */
+}
+.catatan-kecil {
+font-size: 0.875rem; /* Setara 14px */
+}
+/* =========================================
+CONTOH 4: Google Fonts (@import)
+Simpan SS sebagai: css-font-4.png
+========================================= */
+@import url('googleapis.com');
+body {
+font-family: 'Poppins', sans-serif;
+}
+/* =========================================
+CONTOH 5: Font Shorthand (Penulisan Singkat)
+Simpan SS sebagai: css-font-5.png
+========================================= */
+.paragraf-ringkas {
+/* Urutan: style weight size/line-height family */
+font: italic bold 18px/1.6 Arial, sans-serif;
+}
