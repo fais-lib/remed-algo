@@ -1,51 +1,51 @@
 /* =========================================
-CONTOH 1: Font Family & Fallback
+CODE SNIPPET 1: Font Family & Fallback
 Simpan SS sebagai: css-font-1.png
 ========================================= */
-.teks-serif {
-font-family: "Times New Roman", Times, serif;
+.judul-artikel {
+font-family: "Georgia", "Times New Roman", serif;
 }
-.teks-sans {
-font-family: Arial, Helvetica, sans-serif;
+.kode-program {
+font-family: "Fira Code", "Courier New", monospace;
 }
 /* =========================================
-CONTOH 2: Font Style & Font Weight
+CODE SNIPPET 2: Font Style & Font Weight
 Simpan SS sebagai: css-font-2.png
 ========================================= */
-.judul-tebal {
-font-weight: bold;
+.peringatan-penting {
+font-weight: 700;
 font-style: normal;
 }
-.kutipan-miring {
+.catatan-kaki {
 font-style: italic;
-font-weight: 400;
+font-weight: 300;
 }
 /* =========================================
-CONTOH 3: Font Size (Satuan px & rem)
+CODE SNIPPET 3: Font Size (px, rem, vw)
 Simpan SS sebagai: css-font-3.png
 ========================================= */
 html {
 font-size: 16px;
 }
-.sub-judul {
-font-size: 1.5rem; /* Setara 24px */
+.banner-utama {
+font-size: 2.25rem; /* Setara 36px */
 }
-.catatan-kecil {
-font-size: 0.875rem; /* Setara 14px */
+.teks-responsif {
+font-size: 2.5vw; /* Menyesuaikan lebar layar */
 }
 /* =========================================
-CONTOH 4: Google Fonts (@import)
+CODE SNIPPET 4: Google Fonts (@import)
 Simpan SS sebagai: css-font-4.png
 ========================================= */
 @import url('googleapis.com');
-body {
-font-family: 'Poppins', sans-serif;
+.konten-utama {
+font-family: 'Inter', Arial, sans-serif;
 }
 /* =========================================
-CONTOH 5: Font Shorthand (Penulisan Singkat)
+CODE SNIPPET 5: Font Shorthand
 Simpan SS sebagai: css-font-5.png
 ========================================= */
-.paragraf-ringkas {
-/* Urutan: style weight size/line-height family */
-font: italic bold 18px/1.6 Arial, sans-serif;
+.kartu-kutipan {
+/* Urutan: style variant weight size/line-height family */
+font: italic small-caps 600 18px/1.5 "Segoe UI", sans-serif;
 }
