@@ -1,67 +1,52 @@
 ---
-Date: 2026-12-26
-Title: "CSS Fonts"
-Group: "CSS"
+Date: 2026-12-28
+Title: "Tailwind CSS Optimizing for Production (PurgeCSS)"
+Group: "Tailwind"
 Sorts: 11
 Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
+Description: "Dokumentasi optimasi ukuran berkas Tailwind CSS untuk tahap produksi menggunakan PurgeCSS guna menghapus class utilitas yang tidak terpakai."
 ---
 
 ## General
-Properti CSS Fonts digunakan untuk mengatur tipografi dan tampilan huruf pada halaman web. Pengaturan ini mencakup pemilihan jenis huruf (font family), font cadangan (fallback), gaya cetak miring, tingkat ketebalan, ukuran teks yang responsif, hingga pemanggilan font eksternal seperti Google Fonts agar konten mudah dibaca.
+Fitur *Optimizing for Production* pada Tailwind CSS digunakan untuk memangkas ukuran berkas CSS hasil kompilasi sebelum aplikasi dipublikasikan ke lingkungan produksi. Dengan memanfaatkan integrasi PurgeCSS melalui berkas konfigurasi 
 
 ## Attribute
-Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
-• font-family: Menentukan daftar nama font atau kategori umum huruf (serif, sans-serif, monospace, cursive, fantasy).<br>
-• font-style: Mengatur gaya kemiringan teks (normal, italic, oblique).<br>
-• font-weight: Mengatur ketebalan huruf menggunakan kata kunci (normal, bold) atau skala angka (100 hingga 900).<br>
-• font-size: Menentukan ukuran huruf menggunakan satuan absolut (px) maupun relatif (em, rem, %, vw).<br>
-• font-variant: Mengatur tampilan huruf kapital kecil (small-caps).<br>
-• font: Properti singkat (shorthand) untuk menggabungkan beberapa aturan font dalam satu baris deklarasi.<br>
+Beberapa properti dan opsi utama dalam konfigurasi optimasi produksi Tailwind CSS meliputi:<br>
+• `purge`: Properti konfigurasi utama yang menerima daftar jalur (*path*) berkas templat untuk dipindai dari penggunaan *class* CSS.<br>
+• `content`: Properti di dalam objek `purge` untuk menentukan pola direktori dan ekstensi berkas (seperti `./src/**/*.html` atau `./src/**/*.js`) yang akan diperiksa.<br>
+• `enabled`: Opsi boolean (`true` atau `false`) untuk memaksa proses penghapusan CSS berjalan secara manual, termasuk saat mode pengembangan (*development*).<br>
+• `safelist`: Daftar pengecualian di dalam `options` untuk melindungi *class* tertentu (misalnya *class* yang dibentuk secara dinamis lewat JavaScript) agar tidak ikut terhapus.<br>
+• `mode`: Menentukan cakupan pembersihan CSS, seperti `'layers'` (bawaan, hanya membersihkan *layer* tertentu) atau `'all'` (menghapus seluruh *class* tak terpakai termasuk gaya dasar).<br>
 
 ## Example
 
 Conain of example of code
 
 ###  Contoh 1
-![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css_1.png)
+![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind1.png)
 
 ###  Contoh 2
+![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind2.png)
 
 ###  Contoh 3
+![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind3.png)
 
 ###  Contoh 4
+![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind4.png)
 
 ###  Contoh 5
-
-## Security and Privacy
-
-• Pelacakan Pihak Ketiga (Google Fonts): Memuat font eksternal dari server pihak ketiga secara otomatis mengirimkan alamat IP dan informasi User-Agent pengunjung ke penyedia layanan font. Untuk menjaga privasi pengguna (seperti kepatuhan GDPR), disarankan mengunduh berkas font dan menghostingnya secara mandiri (self-hosted) menggunakan aturan @font-face.<br>
-• Keamanan Integritas Sumber Daya: Selalu gunakan protokol https:// saat memanggil lembar gaya font eksternal untuk mencegah penyisipan kode berbahaya (Man-in-the-Middle attack).
-
-## Technical Summary
-• Mekanisme Fallback: Browser membaca nilai font-family dari kiri ke kanan. Jika font pertama tidak terpasang di sistem operasi pengguna, browser akan mencoba font berikutnya hingga menemukan yang tersedia, dengan nama keluarga generik (generic family) wajib diletakkan di urutan paling akhir.<br>
-• Skala Ukuran Relatif: Penggunaan satuan rem (root em) merujuk langsung pada ukuran font elemen <html> (default 16px), sehingga memudahkan penskalaan antarmuka tanpa terpengaruh pewarisan ukuran dari elemen induknya.
-
-## Spesifications
-
-• CSS Fonts Module Level 3 — W3C Recommendation (Spesifikasi standar untuk pemilihan font dasar, ketebalan, gaya, dan ukuran).<br>
-• CSS Fonts Module Level 4 — W3C Working Draft (Penambahan dukungan untuk variable fonts dan kontrol tipografi lanjutan).
+![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind5.png)
 
 ## Compability
 
-| Properti CSS | Chrome | Edge | Firefox | Safari | Opera |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| `font-family` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-| `font-style` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font-weight` | 2.0+ | 12.0+ | 1.0+ | 1.3+ | 3.5+ |
-| `font-size` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font` (Shorthand) | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-
+| Fitur Optimasi Tailwind | PostCSS | Webpack / Vite | Node.js | Browser Modern |
+| :--- | :---: | :---: | :---: | :---: |
+| `purge` (Array Path) | Didukung Penuh | Kompatibel | Didukung | Lintas Browser |
+| `purge.enabled` | Didukung Penuh | Kompatibel | Didukung | Lintas Browser |
+| `options.safelist` | Didukung Penuh | Kompatibel | Didukung | Lintas Browser |
+| `purge.mode` | Didukung Penuh | Kompatibel | Didukung | Lintas Browser |
 
 ## Reference
 
-• Mozilla Developer Network. (2026). CSS fonts. MDN Web Docs. mozilla.org<br>
-• Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com<br>
-• World Wide Web Consortium. (2018). CSS Fonts Module Level 3. W3C. w3.org<br>
+• Tailwind Labs. (2026). Optimizing for Production — Tailwind CSS Documentation. Tailwind CSS. tailwindcss.com

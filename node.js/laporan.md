@@ -1,7 +1,7 @@
 ---
-Date: 2026-12-26
+Date: 2026-12-28
 Title: "Node.js Built-in Modules (Assert, Util, Readline)"
-Group: "Node.js"
+Group: "Node.js
 Sorts: 11
 Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
@@ -32,16 +32,16 @@ Conain of example of code
 ![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js1.png)
 
 ###  Contoh 2
-![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js1.png)
+![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js2.png)
 
 ###  Contoh 3
-![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js1.png)
+![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js3.png)
 
 ###  Contoh 4
-![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js1.png)
+![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js4.png)
 
 ###  Contoh 5
-![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js1.png)
+![Node.js 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/node.js5.png)
 
 ## Compability
 

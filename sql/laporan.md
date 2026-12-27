@@ -1,67 +1,55 @@
 ---
-Date: 2026-12-26
-Title: "CSS Fonts"
-Group: "CSS"
+Date: 2026-12-28
+Title: "SQL Operators (IN and BETWEEN)"
+Group: "SQL"
 Sorts: 11
 Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
+Description: "Dokumentasi penggunaan operator pemfilteran data pada SQL meliputi operator IN, NOT IN, BETWEEN, dan NOT BETWEEN untuk menyaring baris berdasarkan daftar nilai maupun rentang tertentu."
 ---
 
 ## General
-Properti CSS Fonts digunakan untuk mengatur tipografi dan tampilan huruf pada halaman web. Pengaturan ini mencakup pemilihan jenis huruf (font family), font cadangan (fallback), gaya cetak miring, tingkat ketebalan, ukuran teks yang responsif, hingga pemanggilan font eksternal seperti Google Fonts agar konten mudah dibaca.
+
+Operator `IN` dan `BETWEEN` dalam bahasa kueri SQL digunakan bersama klausa `WHERE` untuk mempermudah penyaringan data berdasarkan kriteria tertentu. Operator `IN` memungkinkan pencocokan nilai kolom terhadap sekumpulan nilai spesifik sebagai pengganti penggunaan banyak operator `OR`, sedangkan operator `BETWEEN` digunakan untuk memilih data yang berada di dalam rentang nilai awal dan akhir secara inklusif (baik berupa angka, teks, maupun tanggal).
 
 ## Attribute
-Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
-• font-family: Menentukan daftar nama font atau kategori umum huruf (serif, sans-serif, monospace, cursive, fantasy).<br>
-• font-style: Mengatur gaya kemiringan teks (normal, italic, oblique).<br>
-• font-weight: Mengatur ketebalan huruf menggunakan kata kunci (normal, bold) atau skala angka (100 hingga 900).<br>
-• font-size: Menentukan ukuran huruf menggunakan satuan absolut (px) maupun relatif (em, rem, %, vw).<br>
-• font-variant: Mengatur tampilan huruf kapital kecil (small-caps).<br>
-• font: Properti singkat (shorthand) untuk menggabungkan beberapa aturan font dalam satu baris deklarasi.<br>
+
+Beberapa operator dan klausa utama dalam penyaringan data SQL ini meliputi:<br>
+• `IN`: Menentukan beberapa nilai yang cocok dalam klausa `WHERE` sebagai bentuk ringkas dari kondisi `OR` yang berulang <br>
+• `NOT IN`: Mengecualikan baris data yang nilainya cocok dengan salah satu nilai di dalam daftar yang ditentukan.<br>
+• `BETWEEN`: Memilih nilai dalam rentang tertentu secara inklusif (nilai batas awal dan nilai batas akhir ikut disertakan dalam hasil).<br>
+• `NOT BETWEEN`: Menampilkan baris data yang nilainya berada di luar rentang batas awal dan akhir yang ditentukan.<br>
+• `AND`: Operator logika yang wajib digunakan bersama `BETWEEN` untuk memisahkan batas nilai awal dan batas nilai akhir.<br>
 
 ## Example
 
 Conain of example of code
 
-###  Contoh 1
-![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css_1.png)
+### Contoh 1
 
-###  Contoh 2
+![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql1.png)
 
-###  Contoh 3
+### Contoh 2
+![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql2.png)
 
-###  Contoh 4
+### Contoh 3
+![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql3.png)
 
-###  Contoh 5
+### Contoh 4
+![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql4.png)
 
-## Security and Privacy
-
-• Pelacakan Pihak Ketiga (Google Fonts): Memuat font eksternal dari server pihak ketiga secara otomatis mengirimkan alamat IP dan informasi User-Agent pengunjung ke penyedia layanan font. Untuk menjaga privasi pengguna (seperti kepatuhan GDPR), disarankan mengunduh berkas font dan menghostingnya secara mandiri (self-hosted) menggunakan aturan @font-face.<br>
-• Keamanan Integritas Sumber Daya: Selalu gunakan protokol https:// saat memanggil lembar gaya font eksternal untuk mencegah penyisipan kode berbahaya (Man-in-the-Middle attack).
-
-## Technical Summary
-• Mekanisme Fallback: Browser membaca nilai font-family dari kiri ke kanan. Jika font pertama tidak terpasang di sistem operasi pengguna, browser akan mencoba font berikutnya hingga menemukan yang tersedia, dengan nama keluarga generik (generic family) wajib diletakkan di urutan paling akhir.<br>
-• Skala Ukuran Relatif: Penggunaan satuan rem (root em) merujuk langsung pada ukuran font elemen <html> (default 16px), sehingga memudahkan penskalaan antarmuka tanpa terpengaruh pewarisan ukuran dari elemen induknya.
-
-## Spesifications
-
-• CSS Fonts Module Level 3 — W3C Recommendation (Spesifikasi standar untuk pemilihan font dasar, ketebalan, gaya, dan ukuran).<br>
-• CSS Fonts Module Level 4 — W3C Working Draft (Penambahan dukungan untuk variable fonts dan kontrol tipografi lanjutan).
+### Contoh 5
+![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql5.png)
 
 ## Compability
 
-| Properti CSS | Chrome | Edge | Firefox | Safari | Opera |
+| Operator SQL | Standar ANSI SQL | MySQL / MariaDB | PostgreSQL | SQL Server | SQLite |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `font-family` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-| `font-style` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font-weight` | 2.0+ | 12.0+ | 1.0+ | 1.3+ | 3.5+ |
-| `font-size` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font` (Shorthand) | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-
+| `IN` | Didukung Penuh | Didukung | Didukung | Didukung | Didukung |
+| `NOT IN` | Didukung Penuh | Didukung | Didukung | Didukung | Didukung |
+| `BETWEEN` | Didukung Penuh | Didukung | Didukung | Didukung | Didukung |
+| `NOT BETWEEN` | Didukung Penuh | Didukung | Didukung | Didukung | Didukung |
 
 ## Reference
 
-• Mozilla Developer Network. (2026). CSS fonts. MDN Web Docs. mozilla.org<br>
-• Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com<br>
-• World Wide Web Consortium. (2018). CSS Fonts Module Level 3. W3C. w3.org<br>
+• Refsnes Data. (2026). SQL IN and SQL BETWEEN Operators. W3Schools. w3schools.com<br>
