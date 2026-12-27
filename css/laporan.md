@@ -66,6 +66,4 @@ Conain of example of code
 
 ## Reference
 
-• Mozilla Developer Network. (2026). CSS fonts. MDN Web Docs. mozilla.org<br>
 • Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com<br>
-• World Wide Web Consortium. (2018). CSS Fonts Module Level 3. W3C. w3.org<br>
