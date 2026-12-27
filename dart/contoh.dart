@@ -17,7 +17,7 @@ void main() {                                   // 1. For Loop dasar (mencetak a
   } while (angka > 3);
 
   for (int i = 1; i <= 10; i++) {               // 4. Penggunaan Break (menghentikan perulangan paksa)
-    if (i == 4) break; // Berhenti saat i mencapai 4
+    if (i == 4) break;                          // Berhenti saat i mencapai 4
     print('Break contoh: $i');
   }
 
