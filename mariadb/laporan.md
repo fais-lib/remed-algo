@@ -27,16 +27,16 @@ Conain of example of code
 ![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb1.png)
 
 ###  Contoh 2
-![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb2.png)
+![MariaDB 2](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb2.png)
 
 ###  Contoh 3
-![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb3.png)
+![MariaDB 3](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb3.png)
 
 ###  Contoh 4
-![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb4.png)
+![MariaDB 4](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb4.png)
 
 ###  Contoh 5
-![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb5.png)
+![MariaDB 5](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb5.png)
 
 ## Compability
 

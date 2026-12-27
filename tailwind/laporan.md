@@ -27,16 +27,16 @@ Conain of example of code
 ![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind1.png)
 
 ###  Contoh 2
-![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind2.png)
+![Tailwind 2](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind2.png)
 
 ###  Contoh 3
-![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind3.png)
+![Tailwind 3](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind3.png)
 
 ###  Contoh 4
-![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind4.png)
+![Tailwind 4](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind4.png)
 
 ###  Contoh 5
-![Tailwind 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind5.png)
+![Tailwind 5](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind5.png)
 
 ## Compability
 

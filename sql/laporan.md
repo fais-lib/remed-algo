@@ -30,16 +30,16 @@ Conain of example of code
 ![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql1.png)
 
 ### Contoh 2
-![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql2.png)
+![SQL 2](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql2.png)
 
 ### Contoh 3
-![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql3.png)
+![SQL 3](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql3.png)
 
 ### Contoh 4
-![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql4.png)
+![SQL 4](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql4.png)
 
 ### Contoh 5
-![SQL 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql5.png)
+![SQL 5](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql5.png)
 
 ## Compability
 

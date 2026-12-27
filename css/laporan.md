@@ -55,14 +55,15 @@ Conain of example of code
 
 ## Compability
 
+## Compability
+
 | Properti CSS | Chrome | Edge | Firefox | Safari | Opera |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `font-family` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-| `font-style` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font-weight` | 2.0+ | 12.0+ | 1.0+ | 1.3+ | 3.5+ |
-| `font-size` | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 7.0+ |
-| `font` (Shorthand) | 1.0+ | 12.0+ | 1.0+ | 1.0+ | 3.5+ |
-
+| `font-family` | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
+| `font-style` | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
+| `font-weight` | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
+| `font-size` | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
+| `font` (Shorthand) | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
 
 ## Reference
 
