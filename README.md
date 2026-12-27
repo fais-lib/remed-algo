@@ -1,4 +1,9 @@
-### Nama : Mohandes Faiz Ezzati H. <br > NIM   : 1251170082 <br> Absen : 11
+| Identitas | Keterangan |
+| :--- | :--- |
+| **Nama** | Mohandes Faiz Ezzati H. |
+| **NIM** | 1251170082 |
+| **Absen** | 11 |
+
 ### Materi 
 CSS :
 - CSS Fonts (Font Family, Web Safe, Fallbacks, Style, Size, Google, Pairings, Shorthand)
