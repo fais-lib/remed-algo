@@ -28,12 +28,16 @@ Conain of example of code
 ![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css1.png)
 
 ###  Contoh 2
+![CSS 2](https://github.com/fais-lib/remed-algo/blob/main/css/images/css2.png)
 
 ###  Contoh 3
+![CSS 3](https://github.com/fais-lib/remed-algo/blob/main/css/images/css3.png)
 
 ###  Contoh 4
+![CSS 4](https://github.com/fais-lib/remed-algo/blob/main/css/images/css4.png)
 
 ###  Contoh 5
+![CSS 5](https://github.com/fais-lib/remed-algo/blob/main/css/images/css5.png)
 
 ## Security and Privacy
 
