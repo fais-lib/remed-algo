@@ -1,4 +1,4 @@
-| Identitas | Keterangan |
+
 | :--- | :--- |
 | **Nama** | Mohandes Faiz Ezzati H. |
 | **NIM** | 1251170082 |
