@@ -20,7 +20,7 @@
 /* 4. Font Size menggunakan satuan relatif (rem) */
 
 .paragraf-standar {
-  font-size: 1.125rem;                          /* Setara 18px jika root 16px */
+  font-size: 1.125rem;
 }
 
 /* 5. Font Shorthand (gabungan style, weight, size, dan family) */
