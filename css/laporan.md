@@ -25,7 +25,7 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 Conain of example of code
 
 ###  Contoh 1
-![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css_1.png)
+![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css1.png)
 
 ###  Contoh 2
 
