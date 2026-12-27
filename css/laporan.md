@@ -1,11 +1,11 @@
 ---
-date: 2026-12-26
-title: "CSS Fonts"
-group: "CSS"
-sorts: 11
-terms: "programing"
-owner: Mohandes Faiz Ezzati
-description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
+Date: 2026-12-26
+Title: "CSS Fonts"
+Group: "CSS"
+Sorts: 11
+Terms: "programing"
+Owner: Mohandes Faiz Ezzati
+Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
 ---
 
 ## General
