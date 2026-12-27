@@ -3,7 +3,7 @@ Date: 2026-12-26
 Title: "CSS Fonts"
 Group: "CSS"
 Sorts: 11
-Terms: "programing"
+Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
 Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
 ---
@@ -24,16 +24,16 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 
 Conain of example of code
 
-###  code snipet 1
+###  Contoh 1
 ![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css_1.png)
 
-###  code snipet 2
+###  Contoh 2
 
-###  code snipet 3
+###  Contoh 3
 
-###  code snipet 4
+###  Contoh 4
 
-###  code snipet 5
+###  Contoh 5
 
 ## Security and Privacy
 
