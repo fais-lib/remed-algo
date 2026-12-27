@@ -25,11 +25,11 @@ Beberapa jenis perulangan dan pernyataan kontrol utama dalam modul Dart Loops me
 Conain of example of code
 
 ###  Contoh 1
-![Dart 1]()
-![Dart 2]()
-![Dart 3]()
-![Dart 4]()
-![Dart 5]()
+![Dart 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart1.png)
+![Dart 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart2.png)
+![Dart 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart3.png)
+![Dart 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart4.png)
+![Dart 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart5.png)
 
 ###  Contoh 2
 
