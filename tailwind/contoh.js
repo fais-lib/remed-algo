@@ -1,4 +1,5 @@
 // 1. Konfigurasi dasar purge untuk file HTML
+
 module.exports = {
   purge: ['./src/**/*.html'],
   theme: {},
@@ -7,6 +8,7 @@ module.exports = {
 };
 
 // 2. Konfigurasi purge untuk proyek HTML dan JavaScript
+
 module.exports = {
   purge: [
     './public/**/*.html',
@@ -15,6 +17,7 @@ module.exports = {
 };
 
 // 3. Mengaktifkan purge secara paksa saat mode development untuk pengujian
+
 module.exports = {
   purge: {
     enabled: true,
@@ -23,6 +26,7 @@ module.exports = {
 };
 
 // 4. Menggunakan safelist agar class dinamis tidak ikut terhapus saat optimasi
+
 module.exports = {
   purge: {
     content: ['./src/**/*.html'],
@@ -33,6 +37,7 @@ module.exports = {
 };
 
 // 5. Mengonfigurasi mode purge menjadi 'all' (menghapus semua CSS tak terpakai termasuk base)
+
 module.exports = {
   purge: {
     mode: 'all',
