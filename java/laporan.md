@@ -1,53 +1,58 @@
 ---
 Date: 2026-12-28
-Title: "MariaDB SHOW Statements (COLUMNS, CREATE TABLE, INDEX)"
-Group: "MariaDB"
-Sorts: 11
+Title: "Java For Loop"
+Group: "Java"
+Sorts: 17
 Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan pernyataan SHOW pada MariaDB meliputi SHOW COLUMNS, SHOW CREATE TABLE, dan SHOW INDEX untuk memeriksa struktur dan indeks tabel."
+Description: "Dokumentasi penggunaan struktur perulangan Java For Loop meliputi For Loop dasar, Nested Loops, For-Each Loop, dan contoh penerapannya."
 ---
 
 ## General
-Pernyataan `SHOW` dalam MariaDB digunakan untuk menampilkan informasi metadata mengenai struktur database, definisi tabel, daftar kolom, tipe data, hingga indeks yang terpasang pada suatu tabel. Perintah ini sangat berguna bagi pengembang dan administrator basis data untuk memeriksa rancangan skema tabel secara cepat tanpa perlu membuka antarmuka grafis.
+Perulangan `for` dalam bahasa pemrograman Java digunakan ketika jumlah iterasi atau perulangan blok kode sudah diketahui secara pasti [1.3.1]. Selain perulangan `for` standar, Java juga mendukung perulangan bersarang (*Nested Loops*) untuk memproses struktur multidimensi serta perulangan `for-each` untuk menelusuri elemen di dalam array atau koleksi secara ringkas [1.3.2, 1.4.1].
 
 ## Attribute
-Beberapa pernyataan dan opsi utama dalam pemeriksaan struktur tabel MariaDB meliputi:<br>
-• `SHOW COLUMNS`: Menampilkan daftar kolom beserta tipe data, status `NULL`, kunci (*Key*), nilai bawaan (*Default*), dan informasi tambahan (*Extra*) dari sebuah tabel.<br>
-• `DESCRIBE`: Alias atau bentuk penulisan singkat yang memiliki fungsi sama persis dengan `SHOW COLUMNS`.<br>
-• `SHOW FULL COLUMNS`: Menampilkan informasi kolom secara lebih mendetail, termasuk aturan pengurutan karakter (*Collation*), hak akses (*Privileges*), dan komentar kolom.<br>
-• `SHOW CREATE TABLE`: Menampilkan pernyataan SQL `CREATE TABLE` lengkap yang digunakan untuk membangun ulang tabel beserta seluruh batasan (*constraints*) dan mesin penyimpanannya.<br>
-• `SHOW INDEX`: Menampilkan informasi rinci mengenai seluruh indeks yang ada pada tabel, seperti `PRIMARY KEY`, `UNIQUE`, maupun indeks biasa beserta urutan kolomnya.<br>
+Beberapa komponen dan variasi utama dalam modul Java For Loop meliputi:<br>
+• Statement 1 (Inisialisasi): Dijalankan satu kali sebelum eksekusi blok kode dimulai untuk mendeklarasikan variabel penghitung [1.3.1].<br>
+• Statement 2 (Kondisi): Menentukan syarat berjalannya blok kode; perulangan berhenti saat kondisi bernilai `false` [1.3.1].<br>
+• Statement 3 (Increment/Decrement): Dijalankan setiap kali blok kode selesai dieksekusi untuk memperbarui nilai penghitung [1.3.1].<br>
+• Nested Loops: Perulangan di dalam perulangan (*outer loop* dan *inner loop*), di mana *inner loop* dieksekusi penuh pada setiap satu iterasi *outer loop* [1.4.1].<br>
+• For-Each Loop (`for (type variable : arrayname)`): Sintaksis khusus untuk membaca seluruh elemen array secara berurutan tanpa menggunakan indeks [1.3.2].<br>
 
 ## Example
 
-Conain of example of code
+Contain of example of code
 
-###  Contoh 1
-![MariaDB 1](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb1.png)
+### Contoh 1
+![Java For Loop 1](https://github.com)
 
-###  Contoh 2
-![MariaDB 2](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb2.png)
+### Contoh 2
+![Java For Loop 2](https://github.com)
 
-###  Contoh 3
-![MariaDB 3](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb3.png)
+### Contoh 3
+![Java For Loop 3](https://github.com)
 
-###  Contoh 4
-![MariaDB 4](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb4.png)
+### Contoh 4
+![Java For Loop 4](https://github.com)
 
-###  Contoh 5
-![MariaDB 5](https://github.com/fais-lib/remed-algo/blob/main/mariadb/images/mariadb5.png)
+### Contoh 5
+![Java For Loop 5](https://github.com)
+
+## Technical Summary
+• Efisiensi Iterasi Terukur: Penggunaan `for` loop standar memberikan kendali penuh terhadap indeks awal, langkah kenaikan, dan batas akhir iterasi dibandingkan `while` loop [1.3.1, 1.3.2].<br>
+• Keterbatasan For-Each Loop: Perulangan `for-each` hanya membaca nilai elemen secara berurutan (*read-only* terhadap struktur indeks) sehingga tidak cocok digunakan jika program perlu mengubah isi array berdasarkan nomor indeksnya [1.3.2].
+
+## Spesifications
+• The Java Language Specification (JLS §14.14 — The `for` Statement) — Spesifikasi resmi Oracle untuk konstruksi *basic for statement* dan *enhanced for statement* (`for-each`).<br>
+• Java Virtual Machine (JVM) Bytecode Specification — Mengatur kompilasi instruksi perulangan menjadi lompatan kondisional yang optimal di tingkat *bytecode*.
 
 ## Compability
 
-| Pernyataan MariaDB | MariaDB Server | MySQL | phpMyAdmin | HeidiSQL / DBeaver |
-| :--- | :---: | :---: | :---: | :---: |
-| `SHOW COLUMNS` | Didukung Penuh | Kompatibel | Didukung | Didukung |
-| `DESCRIBE` | Didukung Penuh | Kompatibel | Didukung | Didukung |
-| `SHOW FULL COLUMNS` | Didukung Penuh | Kompatibel | Didukung | Didukung |
-| `SHOW CREATE TABLE` | Didukung Penuh | Kompatibel | Didukung | Didukung |
-| `SHOW INDEX` | Didukung Penuh | Kompatibel | Didukung | Didukung |
+| Lingkungan / Versi | Dukungan | Keterangan |
+| :--- | :---: | :--- |
+| Java SE 1.0 – Java 21+ LTS | Didukung Penuh | `for` dan *nested loop* tersedia sejak Java 1.0; `for-each` diperkenalkan sejak Java SE 5.0. |
+| OpenJDK / Oracle JDK | Didukung Penuh | Kompatibel penuh di seluruh distribusi JDK modern. |
+| Windows / macOS / Linux | Didukung Penuh | Berjalan lintas platform di atas Java Virtual Machine (JVM). |
 
 ## Reference
-
-• MariaDB Foundation. (2026). SHOW Statements (SHOW COLUMNS, SHOW CREATE TABLE, SHOW INDEX). MariaDB Knowledge Base. mariadb.com<br>
+• Refsnes Data. (2026). Java For Loop. W3Schools. w3schools.com [1.3.1]<br>
