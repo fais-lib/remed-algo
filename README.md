@@ -14,10 +14,8 @@ DART :
 - Dart For Loop
 - Dart Break/Continue
 
-MariaDB :
-- SHOW COLUMNS
-- SHOW CREATE TABLE
-- SHOW INDEX
+Java :
+- Java For Loop (For Loop, Nested Loops, For-Each Loop, Real-Life Examples)
 
 Node.js :
 - Assert Module
