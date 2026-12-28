@@ -23,19 +23,19 @@ Conain of example of code
 
 ### Contoh 1
 
-![SQL-Between 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql1.png)
+![SQL-Between 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-beetwen1.png)
 
 ### Contoh 2
-![SQL-Between 2](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql2.png)
+![SQL-Between 2](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-beetwen2.png)
 
 ### Contoh 3
-![SQL-Between 3](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql3.png)
+![SQL-Between 3](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-beetwen3.png)
 
 ### Contoh 4
-![SQL-Between 4](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql4.png)
+![SQL-Between 4](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-beetwen4.png)
 
 ### Contoh 5
-![SQL-Between 5](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql5.png)
+![SQL-Between 5](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-beetwen5.png)
 
 ## Technical Summary
 • Kesetaraan Logika: Ekspresi `kolom BETWEEN A AND B` secara internal dievaluasi oleh sistem basis data sebagai `kolom >= A AND kolom <= B`.<br>

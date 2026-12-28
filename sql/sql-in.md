@@ -23,19 +23,19 @@ Conain of example of code
 
 ### Contoh 1
 
-![SQL-In 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql1.png)
+![SQL-In 1](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-in1.png)
 
 ### Contoh 2
-![SQL-In 2](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql2.png)
+![SQL-In 2](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-in2.png)
 
 ### Contoh 3
-![SQL-In 3](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql3.png)
+![SQL-In 3](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-in3.png)
 
 ### Contoh 4
-![SQL-In 4](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql4.png)
+![SQL-In 4](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-in4.png)
 
 ### Contoh 5
-![SQL-In 5](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql5.png)
+![SQL-In 5](https://github.com/fais-lib/remed-algo/blob/main/sql/images/sql-in5.png)
 
 ## Technical Summary
 • Sifat Inklusif: Operator `IN` memeriksa kesetaraan nilai secara eksak (`=`) terhadap setiap elemen di dalam daftar.<br>
