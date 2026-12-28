@@ -24,19 +24,19 @@ Beberapa bagian dan variasi utama dalam modul Dart For Loop meliputi:<br>
 Conain of example of code
 
 ###  Contoh 1
-![Dart-For-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart1.png)
+![Dart-For-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop1.png)
 
 ###  Contoh 2
-![Dart-For-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart2.png)
+![Dart-For-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop2.png)
 
 ###  Contoh 3
-![Dart-For-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart3.png)
+![Dart-For-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop3.png)
 
 ###  Contoh 4
-![Dart-For-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart4.png)
+![Dart-For-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop4.png)
 
 ###  Contoh 5
-![Dart-For-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart5.png)
+![Dart-For-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop5.png)
 
 ## Technical Summary
 • Pre-Test vs Post-Test Loop: Perulangan `while` merupakan *pre-test loop* (memeriksa kondisi di awal), sedangkan `do-while` merupakan *post-test loop* (memeriksa kondisi di akhir iterasi).<br>
