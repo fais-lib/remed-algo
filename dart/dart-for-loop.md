@@ -22,19 +22,19 @@ Beberapa komponen dan jenis perulangan utama dalam modul Dart While Loop meliput
 Conain of example of code
 
 ###  Contoh 1
-![Dart-While-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart1.png)
+![Dart-While-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop1.png)
 
 ###  Contoh 2
-![Dart-While-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart2.png)
+![Dart-While-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop2.png)
 
 ###  Contoh 3
-![Dart-While-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart3.png)
+![Dart-While-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop3.png)
 
 ###  Contoh 4
-![Dart-While-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart4.png)
+![Dart-While-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop4.png)
 
 ###  Contoh 5
-![Dart-While-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart5.png)
+![Dart-While-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop5.png)
 
 
 ## Technical Summary
