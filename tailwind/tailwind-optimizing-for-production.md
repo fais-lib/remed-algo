@@ -24,19 +24,19 @@ Beberapa opsi konfigurasi utama pada properti `purge` di `tailwind.config.js` (T
 Contain of example of code
 
 ### Contoh 1
-![Tailwind-Production 1](https://github.com)
+![Tailwind-Production 1](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production1.png)
 
 ### Contoh 2
-![Tailwind-Production 2](https://github.com)
+![Tailwind-Production 2](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production2.png)
 
 ### Contoh 3
-![Tailwind-Production 3](https://github.com)
+![Tailwind-Production 3](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production3.png)
 
 ### Contoh 4
-![Tailwind-Production 4](https://github.com)
+![Tailwind-Production 4](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production4.png)
 
 ### Contoh 5
-![Tailwind-Production 5](https://github.com)
+![Tailwind-Production 5](https://github.com/fais-lib/remed-algo/blob/main/tailwind/images/tailwind-production5.png)
 
 ## Technical Summary
 • Pencocokan String Mentah (PurgeCSS): PurgeCSS memindai berkas templat menggunakan ekspresi reguler `/[^<>"'`\s]*[^<>"'`\s:]/g` tanpa mengeksekusi JavaScript, sehingga nama kelas harus ditulis secara utuh dan tidak boleh digabung secara dinamis (string concatenation).<br>
