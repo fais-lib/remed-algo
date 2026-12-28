@@ -2,7 +2,7 @@
 Date: 2026-12-28
 Title: "CSS Fonts"
 Group: "CSS"
-Sorts: 1
+Sorts: 17
 Terms: "Programing"
 Owner: Mohandes Faiz Ezzati
 Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
@@ -39,11 +39,6 @@ Conain of example of code
 ###  Contoh 5
 ![CSS-Fonts 5](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts5.png)
 
-## Security and Privacy
-
-• Pelacakan Pihak Ketiga (Google Fonts): Memuat font eksternal dari server pihak ketiga secara otomatis mengirimkan alamat IP dan informasi User-Agent pengunjung ke penyedia layanan font. Untuk menjaga privasi pengguna (seperti kepatuhan GDPR), disarankan mengunduh berkas font dan menghostingnya secara mandiri (self-hosted) menggunakan aturan @font-face.<br>
-• Keamanan Integritas Sumber Daya: Selalu gunakan protokol https:// saat memanggil lembar gaya font eksternal untuk mencegah penyisipan kode berbahaya (Man-in-the-Middle attack).
-
 ## Technical Summary
 • Mekanisme Fallback: Browser membaca nilai font-family dari kiri ke kanan. Jika font pertama tidak terpasang di sistem operasi pengguna, browser akan mencoba font berikutnya hingga menemukan yang tersedia, dengan nama keluarga generik (generic family) wajib diletakkan di urutan paling akhir.<br>
 • Skala Ukuran Relatif: Penggunaan satuan rem (root em) merujuk langsung pada ukuran font elemen <html> (default 16px), sehingga memudahkan penskalaan antarmuka tanpa terpengaruh pewarisan ukuran dari elemen induknya.
@@ -52,8 +47,6 @@ Conain of example of code
 
 • CSS Fonts Module Level 3 — W3C Recommendation (Spesifikasi standar untuk pemilihan font dasar, ketebalan, gaya, dan ukuran).<br>
 • CSS Fonts Module Level 4 — W3C Working Draft (Penambahan dukungan untuk variable fonts dan kontrol tipografi lanjutan).
-
-## Compability
 
 ## Compability
 
