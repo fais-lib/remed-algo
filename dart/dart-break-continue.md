@@ -22,19 +22,19 @@ Beberapa pernyataan dan mekanisme kontrol dalam modul Dart Break/Continue melipu
 Conain of example of code
 
 ###  Contoh 1
-![Dart-Break-Continue 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart1.png)
+![Dart-Break-Continue 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue1.png)
 
 ###  Contoh 2
-![Dart-Break-Continue 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart2.png)
+![Dart-Break-Continue 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue2.png)
 
 ###  Contoh 3
-![Dart-Break-Continue 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart3.png)
+![Dart-Break-Continue 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue3.png)
 
 ###  Contoh 4
-![Dart-Break-Continue 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart4.png)
+![Dart-Break-Continue 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue4.png)
 
 ###  Contoh 5
-![Dart-Break-Continue 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart5.png)
+![Dart-Break-Continue 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue5.png)
 
 ## Spesifications
 • Dart Language Specification (ECMA-408) — Mendefinisikan aturan *jump statements* (`break` dan `continue`) serta cakupan target perulangan atau `switch` yang valid.<br>
