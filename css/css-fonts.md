@@ -25,19 +25,19 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 Conain of example of code
 
 ###  Contoh 1
-![CSS 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css1.png)
+![CSS-Fonts 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts1.png)
 
 ###  Contoh 2
-![CSS 2](https://github.com/fais-lib/remed-algo/blob/main/css/images/css2.png)
+![CSS-Fonts 2](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts2.png)
 
 ###  Contoh 3
-![CSS 3](https://github.com/fais-lib/remed-algo/blob/main/css/images/css3.png)
+![CSS-Fonts 3](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts3.png)
 
 ###  Contoh 4
-![CSS 4](https://github.com/fais-lib/remed-algo/blob/main/css/images/css4.png)
+![CSS-Fonts 4](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts4.png)
 
 ###  Contoh 5
-![CSS 5](https://github.com/fais-lib/remed-algo/blob/main/css/images/css5.png)
+![CSS-Fonts 5](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts5.png)
 
 ## Security and Privacy
 
