@@ -1,46 +1,62 @@
-// 1. Konfigurasi dasar purge untuk file HTML
+/* =========================================================
+   MATERI: TAILWIND CSS v2 - OPTIMIZING FOR PRODUCTION / PURGECSS (5 CONTOH)
+   ========================================================= */
 
+// 1. Basic usage: Konfigurasi array 'purge' di tailwind.config.js
 module.exports = {
-  purge: ['./src/**/*.html'],
+  purge: [
+    './src/**/*.html',
+    './src/**/*.vue',
+    './src/**/*.jsx',
+  ],
   theme: {},
   variants: {},
   plugins: [],
 };
 
-// 2. Konfigurasi purge untuk proyek HTML dan JavaScript
-
-module.exports = {
-  purge: [
-    './public/**/*.html',
-    './src/**/*.js',
-  ],
-};
-
-// 3. Mengaktifkan purge secara paksa saat mode development untuk pengujian
-
-module.exports = {
+// 2. Enabling manually: Mengaktifkan purge secara manual dengan objek konfigurasi
+const manualPurgeConfig = {
   purge: {
     enabled: true,
     content: ['./src/**/*.html'],
   },
 };
 
-// 4. Menggunakan safelist agar class dinamis tidak ikut terhapus saat optimasi
-
-module.exports = {
+// 3. Safelisting specific classes: Melindungi kelas dinamis agar tidak terhapus PurgeCSS
+const safelistPurgeConfig = {
   purge: {
     content: ['./src/**/*.html'],
-    options: {
-      safelist: ['bg-red-500', 'text-center', 'hidden'],
+    safelist: [
+      'bg-blue-500',
+      'text-center',
+      'hover:opacity-100',
+      'lg:text-right',
+    ],
+  },
+};
+
+// 4. Transforming content: Mengubah file Markdown menjadi HTML sebelum dipindai PurgeCSS
+const remark = require('remark');
+const transformPurgeConfig = {
+  purge: {
+    content: ['./src/**/*.{html,md}'],
+    transform: {
+      md: (content) => {
+        return remark().process(content);
+      },
     },
   },
 };
 
-// 5. Mengonfigurasi mode purge menjadi 'all' (menghapus semua CSS tak terpakai termasuk base)
 
-module.exports = {
+// 5. Removing all unused styles: Menghapus seluruh CSS tidak terpakai termasuk pihak ketiga
+const removeAllConfig = {
   purge: {
     mode: 'all',
-    content: ['./src/**/*.html'],
+    preserveHtmlElements: false,
+    content: [
+      './src/**/*.js',
+      './node_modules/flatpickr/**/*.js',
+    ],
   },
 };
