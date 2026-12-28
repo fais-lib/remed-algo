@@ -24,19 +24,19 @@ Beberapa komponen dan variasi utama dalam modul Java For Loop meliputi:<br>
 Contain of example of code
 
 ### Contoh 1
-![Java For Loop 1](https://github.com)
+![Java-For-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop1.png)
 
 ### Contoh 2
-![Java For Loop 2](https://github.com)
+![Java-For-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop2.png)
 
 ### Contoh 3
-![Java For Loop 3](https://github.com)
+![Java-For-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop3.png)
 
 ### Contoh 4
-![Java For Loop 4](https://github.com)
+![Java-For-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop4.png)
 
 ### Contoh 5
-![Java For Loop 5](https://github.com)
+![Java-For-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop5.png)
 
 ## Technical Summary
 • Efisiensi Iterasi Terukur: Penggunaan `for` loop standar memberikan kendali penuh terhadap indeks awal, langkah kenaikan, dan batas akhir iterasi dibandingkan `while` loop [1.3.1, 1.3.2].<br>
