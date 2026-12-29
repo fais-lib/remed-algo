@@ -24,19 +24,19 @@ Beberapa metode utama dalam modul Node.js Util meliputi:<br>
 Contain of example of code
 
 ### Contoh 1
-![Nodejs Util 1](https://github.com)
+![Nodejs-Util 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module1.png)
 
 ### Contoh 2
-![Nodejs Util 2](https://github.com)
+![Nodejs-Util 2](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module2.png)
 
 ### Contoh 3
-![Nodejs Util 3](https://github.com)
+![Nodejs-Util 3](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module3.png)
 
 ### Contoh 4
-![Nodejs Util 4](https://github.com)
+![Nodejs-Util 4](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module4.png)
 
 ### Contoh 5
-![Nodejs Util 5](https://github.com)
+![Nodejs-Util 5](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-util-module5.png)
 
 ## Technical Summary
 • Efisiensi Asynchronous Modern: Fungsi `util.promisify()` memudahkan integrasi fungsi-fungsi lama Node.js agar dapat digunakan bersama sintaksis modern `async/await`.<br>

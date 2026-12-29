@@ -24,19 +24,19 @@ Beberapa metode utama dalam modul Node.js Assert meliputi:<br>
 Contain of example of code
 
 ### Contoh 1
-![Nodejs Assert 1](https://github.com)
+![Nodejs-Assert 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module1.png)
 
 ### Contoh 2
-![Nodejs Assert 2](https://github.com)
+![Nodejs-Assert 2](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module2.png)
 
 ### Contoh 3
-![Nodejs Assert 3](https://github.com)
+![Nodejs-Assert 3](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module3.png)
 
 ### Contoh 4
-![Nodejs Assert 4](https://github.com)
+![Nodejs-Assert 4](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module4.png)
 
 ### Contoh 5
-![Nodejs Assert 5](https://github.com)
+![Nodejs-Assert 5](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-assert-module5.png)
 
 ## Technical Summary
 • Modul Bawaan Tanpa Instalasi: Modul `assert` sudah terpasang secara bawaan di dalam Node.js dan dapat langsung dipanggil menggunakan `require('assert')`.<br>

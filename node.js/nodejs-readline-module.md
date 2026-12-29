@@ -24,19 +24,19 @@ Beberapa metode dan *event* utama dalam modul Node.js Readline meliputi:<br>
 Contain of example of code
 
 ### Contoh 1
-![Nodejs Readline 1](https://github.com)
+![Nodejs-Readline 1](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-readline-module1.png)
 
 ### Contoh 2
-![Nodejs Readline 2](https://github.com)
+![Nodejs-Readline 2](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-readline-module2.png)
 
 ### Contoh 3
-![Nodejs Readline 3](https://github.com)
+![Nodejs-Readline 3](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-readline-module3.png)
 
 ### Contoh 4
-![Nodejs Readline 4](https://github.com)
+![Nodejs-Readline 4](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-readline-module4.png)
 
 ### Contoh 5
-![Nodejs Readline 5](https://github.com)
+![Nodejs-Readline 5](https://github.com/fais-lib/remed-algo/blob/main/node.js/images/nodejs-readline-module5.png)
 
 ## Technical Summary
 • Arsitektur Berbasis Event: Instance `readline.Interface` mewarisi kelas `EventEmitter`, sehingga interaksi pembacaan baris dikelola secara asinkron melalui pendengar *event* seperti `'line'` dan `'close'`.<br>
